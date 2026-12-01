@@ -50,7 +50,7 @@ This project explores the dataset to answer 10 critical questions:
 4. Run the cells sequentially to view the data cleaning process and generated visualizations.
 
 ## 👨‍💻 Author
-**[Your Name]**
+**[Yojit Punyani]**
 *   **LinkedIn:** [www.linkedin.com/in/YojitPunyani]
 
 *   **Email:** [YojitPny@gmail.com]
